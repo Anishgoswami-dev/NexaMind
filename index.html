@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaMind — AI Workflow & Decision Assistant | FlowZint 2026</title>
+  <meta name="description" content="NexaMind is an AI-powered intelligent workflow and decision assistant platform. Automate tasks, analyze data, and get AI coaching — all in one place." />
+  <meta name="keywords" content="AI assistant, workflow automation, decision intelligence, NexaMind, FlowZint hackathon 2026" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- PARTICLE CANVAS BACKGROUND -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- ==================== LANDING PAGE ==================== -->
+  <section id="landing-page" class="landing-page">
+    <nav class="landing-nav">
+      <div class="nav-logo">
+        <svg class="logo-icon" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="18" cy="18" r="17" stroke="url(#grad1)" stroke-width="2"/>
+          <circle cx="18" cy="10" r="3" fill="#6c63ff"/>
+          <circle cx="10" cy="22" r="3" fill="#00d4ff"/>
+          <circle cx="26" cy="22" r="3" fill="#a78bfa"/>
+          <line x1="18" y1="10" x2="10" y2="22" stroke="#6c63ff" stroke-width="1.5" opacity="0.6"/>
+          <line x1="18" y1="10" x2="26" y2="22" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+          <line x1="10" y1="22" x2="26" y2="22" stroke="#a78bfa" stroke-width="1.5" opacity="0.6"/>
+          <circle cx="18" cy="18" r="4" fill="url(#grad2)" opacity="0.8"/>
+          <defs>
+            <linearGradient id="grad1" x1="0" y1="0" x2="36" y2="36">
+              <stop offset="0%" stop-color="#6c63ff"/>
+              <stop offset="100%" stop-color="#00d4ff"/>
+            </linearGradient>
+            <radialGradient id="grad2" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#6c63ff" stop-opacity="0.5"/>
+            </radialGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">Nexa<span class="logo-accent">Mind</span></span>
+      </div>
+      <div class="nav-badges">
+        <span class="badge badge-hackathon">FlowZint AI 2026</span>
+        <span class="badge badge-category">Open Innovation</span>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="pulse-dot"></span>
+        AI-Powered Platform · Open Innovation
+      </div>
+      <h1 class="hero-title">
+        The Future of<br/>
+        <span class="gradient-text">Intelligent Work</span><br/>
+        Starts Here
+      </h1>
+      <p class="hero-subtitle">
+        NexaMind unifies AI chat, workflow automation, data analysis, and goal coaching into one seamless intelligent assistant platform — built to solve real business problems at scale.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary" id="launch-app-btn" onclick="launchApp()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 3l14 9-14 9V3z" fill="currentColor"/></svg>
+          Launch NexaMind
+        </button>
+        <button class="btn-ghost" onclick="scrollToFeatures()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Explore Features
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="4">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">AI Modules</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="100">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">Self-Contained</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="0">0</span><span class="stat-unit">ms</span>
+          <span class="stat-label">Setup Time</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature Highlights -->
+    <div class="feature-cards" id="features-section">
+      <div class="feature-card" style="--delay:0s">
+        <div class="feature-icon" style="--color:#6c63ff">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" fill="currentColor"/></svg>
+        </div>
+        <h3>AI Chat Assistant</h3>
+        <p>Context-aware conversations powered by intelligent response engine. Get answers, strategies, and insights instantly.</p>
+        <span class="feature-tag">Natural Language AI</span>
+      </div>
+      <div class="feature-card" style="--delay:0.1s">
+        <div class="feature-icon" style="--color:#00d4ff">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Workflow Automation</h3>
+        <p>Build intelligent automation pipelines with triggers, conditions, and actions. Visualize your business logic flow.</p>
+        <span class="feature-tag">No-Code Builder</span>
+      </div>
+      <div class="feature-card" style="--delay:0.2s">
+        <div class="feature-icon" style="--color:#10b981">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 3h18v18H3V3zm4 14l4-4 3 3 5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Data Analyzer</h3>
+        <p>Paste any data and let NexaMind's AI extract patterns, anomalies, and actionable insights in seconds.</p>
+        <span class="feature-tag">AI-Driven Insights</span>
+      </div>
+      <div class="feature-card" style="--delay:0.3s">
+        <div class="feature-icon" style="--color:#f59e0b">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="currentColor"/></svg>
+        </div>
+        <h3>Goal AI Coach</h3>
+        <p>Set goals and receive AI-powered coaching, progress tracking, and personalized recommendations to stay on track.</p>
+        <span class="feature-tag">Smart Coaching</span>
+      </div>
+    </div>
+
+    <div class="landing-footer">
+      <p>Submitted for <strong>FlowZint AI Hackathon 2026</strong> · Open Innovation Category</p>
+      <a href="https://flowzint.in/2026/ai/hackothon" target="_blank" class="portal-link">Official Submission Portal ↗</a>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN APP ==================== -->
+  <div id="main-app" class="main-app hidden">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-logo">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 36 36" fill="none">
+          <circle cx="18" cy="18" r="17" stroke="url(#grad1s)" stroke-width="2"/>
+          <circle cx="18" cy="10" r="3" fill="#6c63ff"/>
+          <circle cx="10" cy="22" r="3" fill="#00d4ff"/>
+          <circle cx="26" cy="22" r="3" fill="#a78bfa"/>
+          <line x1="18" y1="10" x2="10" y2="22" stroke="#6c63ff" stroke-width="1.5" opacity="0.6"/>
+          <line x1="18" y1="10" x2="26" y2="22" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+          <line x1="10" y1="22" x2="26" y2="22" stroke="#a78bfa" stroke-width="1.5" opacity="0.6"/>
+          <circle cx="18" cy="18" r="4" fill="url(#grad2s)" opacity="0.8"/>
+          <defs>
+            <linearGradient id="grad1s" x1="0" y1="0" x2="36" y2="36">
+              <stop offset="0%" stop-color="#6c63ff"/>
+              <stop offset="100%" stop-color="#00d4ff"/>
+            </linearGradient>
+            <radialGradient id="grad2s" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#6c63ff" stop-opacity="0.5"/>
+            </radialGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">Nexa<span class="logo-accent">Mind</span></span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-item active" id="nav-dashboard" onclick="switchTab('dashboard')" data-tab="dashboard">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1" fill="currentColor"/><rect x="14" y="3" width="7" height="7" rx="1" fill="currentColor" opacity="0.5"/><rect x="3" y="14" width="7" height="7" rx="1" fill="currentColor" opacity="0.5"/><rect x="14" y="14" width="7" height="7" rx="1" fill="currentColor" opacity="0.5"/></svg>
+          Dashboard
+        </button>
+        <button class="nav-item" id="nav-chat" onclick="switchTab('chat')" data-tab="chat">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          AI Chat
+          <span class="nav-badge" id="chat-badge">AI</span>
+        </button>
+        <button class="nav-item" id="nav-workflow" onclick="switchTab('workflow')" data-tab="workflow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="6" r="2" fill="currentColor" opacity="0.7"/><circle cx="19" cy="18" r="2" fill="currentColor" opacity="0.7"/><path d="M7 12h4M13 8l4-2M13 16l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          Workflow Builder
+        </button>
+        <button class="nav-item" id="nav-analyzer" onclick="switchTab('analyzer')" data-tab="analyzer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 17l4-4 3 3 5-6 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5" opacity="0.4"/></svg>
+          Data Analyzer
+        </button>
+        <button class="nav-item" id="nav-goals" onclick="switchTab('goals')" data-tab="goals">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" opacity="0.4"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2" opacity="0.7"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
+          Goal Coach
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="ai-status">
+          <span class="status-dot active"></span>
+          <span>AI Engine Online</span>
+        </div>
+        <button class="btn-back-home" onclick="openSettingsModal()" style="margin-bottom: 8px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/></svg>
+          API Settings
+        </button>
+        <button class="btn-back-home" onclick="goHome()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M3 12l9-9 9 9M5 10v10h5v-6h4v6h5V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Home
+        </button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="app-main">
+
+      <!-- HEADER -->
+      <header class="app-header">
+        <div class="header-left">
+          <h2 class="page-title" id="page-title">Dashboard</h2>
+          <span class="page-subtitle" id="page-subtitle">Welcome back — your AI assistant is ready</span>
+        </div>
+        <div class="header-right">
+          <div class="header-search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input type="text" id="global-search" placeholder="Ask NexaMind anything..." onkeypress="handleGlobalSearch(event)" />
+          </div>
+          <div class="header-avatar">
+            <span>N</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- TAB PANELS -->
+      <div class="tab-panels">
+
+        <!-- ===== DASHBOARD TAB ===== -->
+        <div class="tab-panel active" id="tab-dashboard">
+          <div class="stats-grid">
+            <div class="stat-card" style="--accent:#6c63ff">
+              <div class="stat-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+              <div class="stat-card-body">
+                <div class="stat-card-num" id="dash-messages">0</div>
+                <div class="stat-card-label">AI Messages Sent</div>
+              </div>
+              <div class="stat-card-trend up">↑ Live</div>
+            </div>
+            <div class="stat-card" style="--accent:#00d4ff">
+              <div class="stat-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="5" cy="12" r="2" fill="currentColor"/><circle cx="19" cy="6" r="2" fill="currentColor" opacity="0.7"/><circle cx="19" cy="18" r="2" fill="currentColor" opacity="0.7"/><path d="M7 12h4M13 8l4-2M13 16l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+              <div class="stat-card-body">
+                <div class="stat-card-num" id="dash-workflows">0</div>
+                <div class="stat-card-label">Workflows Created</div>
+              </div>
+              <div class="stat-card-trend up">↑ Active</div>
+            </div>
+            <div class="stat-card" style="--accent:#10b981">
+              <div class="stat-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 17l4-4 3 3 5-6 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <div class="stat-card-body">
+                <div class="stat-card-num" id="dash-analyses">0</div>
+                <div class="stat-card-label">Data Sets Analyzed</div>
+              </div>
+              <div class="stat-card-trend up">↑ Ready</div>
+            </div>
+            <div class="stat-card" style="--accent:#f59e0b">
+              <div class="stat-card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" opacity="0.4"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2" opacity="0.7"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg></div>
+              <div class="stat-card-body">
+                <div class="stat-card-num" id="dash-goals">0</div>
+                <div class="stat-card-label">Goals Tracked</div>
+              </div>
+              <div class="stat-card-trend up">↑ On Track</div>
+            </div>
+          </div>
+
+          <div class="dashboard-grid">
+            <div class="dash-card wide">
+              <div class="dash-card-header">
+                <h3>AI Activity Feed</h3>
+                <span class="live-badge"><span class="pulse-dot small"></span> Live</span>
+              </div>
+              <div class="activity-feed" id="activity-feed">
+                <div class="activity-item">
+                  <span class="activity-dot" style="background:#6c63ff"></span>
+                  <div class="activity-body">
+                    <span class="activity-action">NexaMind initialized</span>
+                    <span class="activity-time">Just now</span>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-dot" style="background:#00d4ff"></span>
+                  <div class="activity-body">
+                    <span class="activity-action">AI Engine connected & ready</span>
+                    <span class="activity-time">Just now</span>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <span class="activity-dot" style="background:#10b981"></span>
+                  <div class="activity-body">
+                    <span class="activity-action">All modules loaded successfully</span>
+                    <span class="activity-time">Just now</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3>Quick Actions</h3>
+              </div>
+              <div class="quick-actions">
+                <button class="quick-action-btn" onclick="switchTab('chat')" style="--color:#6c63ff">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                  Start AI Chat
+                </button>
+                <button class="quick-action-btn" onclick="switchTab('workflow')" style="--color:#00d4ff">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  New Workflow
+                </button>
+                <button class="quick-action-btn" onclick="switchTab('analyzer')" style="--color:#10b981">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3 5-5M12 3C7.03 3 3 7.03 3 12s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  Analyze Data
+                </button>
+                <button class="quick-action-btn" onclick="switchTab('goals')" style="--color:#f59e0b">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                  Add Goal
+                </button>
+              </div>
+            </div>
+
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3>AI Performance</h3>
+              </div>
+              <div class="perf-meters">
+                <div class="perf-item">
+                  <div class="perf-label"><span>Response Accuracy</span><span class="perf-val">96%</span></div>
+                  <div class="perf-bar"><div class="perf-fill" style="--w:96%;--color:#6c63ff"></div></div>
+                </div>
+                <div class="perf-item">
+                  <div class="perf-label"><span>Automation Speed</span><span class="perf-val">88%</span></div>
+                  <div class="perf-bar"><div class="perf-fill" style="--w:88%;--color:#00d4ff"></div></div>
+                </div>
+                <div class="perf-item">
+                  <div class="perf-label"><span>Data Insight Quality</span><span class="perf-val">93%</span></div>
+                  <div class="perf-bar"><div class="perf-fill" style="--w:93%;--color:#10b981"></div></div>
+                </div>
+                <div class="perf-item">
+                  <div class="perf-label"><span>Goal Prediction Score</span><span class="perf-val">79%</span></div>
+                  <div class="perf-bar"><div class="perf-fill" style="--w:79%;--color:#f59e0b"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== AI CHAT TAB ===== -->
+        <div class="tab-panel" id="tab-chat">
+          <div class="chat-container">
+            <div class="chat-sidebar">
+              <div class="chat-sidebar-title">Conversations</div>
+              <div class="chat-history" id="chat-history">
+                <div class="chat-history-item active">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="2"/></svg>
+                  New Conversation
+                </div>
+              </div>
+              <div class="chat-suggestions-section">
+                <div class="chat-suggestions-title">Suggested Topics</div>
+                <div class="suggestion-chips">
+                  <button class="chip" onclick="sendSuggestedMessage('How can I automate my sales pipeline?')">Sales Automation</button>
+                  <button class="chip" onclick="sendSuggestedMessage('Analyze my business workflow for bottlenecks')">Workflow Analysis</button>
+                  <button class="chip" onclick="sendSuggestedMessage('What AI tools can improve team productivity?')">AI Productivity</button>
+                  <button class="chip" onclick="sendSuggestedMessage('Create a customer support strategy using AI')">Support Strategy</button>
+                  <button class="chip" onclick="sendSuggestedMessage('How do I scale my startup using AI automation?')">Scale with AI</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="chat-main">
+              <div class="chat-messages" id="chat-messages">
+                <div class="chat-welcome">
+                  <div class="chat-welcome-icon">
+                    <svg width="40" height="40" viewBox="0 0 36 36" fill="none">
+                      <circle cx="18" cy="18" r="17" stroke="url(#gchat)" stroke-width="2"/>
+                      <circle cx="18" cy="10" r="3" fill="#6c63ff"/>
+                      <circle cx="10" cy="22" r="3" fill="#00d4ff"/>
+                      <circle cx="26" cy="22" r="3" fill="#a78bfa"/>
+                      <line x1="18" y1="10" x2="10" y2="22" stroke="#6c63ff" stroke-width="1.5" opacity="0.7"/>
+                      <line x1="18" y1="10" x2="26" y2="22" stroke="#00d4ff" stroke-width="1.5" opacity="0.7"/>
+                      <line x1="10" y1="22" x2="26" y2="22" stroke="#a78bfa" stroke-width="1.5" opacity="0.7"/>
+                      <circle cx="18" cy="18" r="3.5" fill="url(#gchat2)" opacity="0.9"/>
+                      <defs>
+                        <linearGradient id="gchat" x1="0" y1="0" x2="36" y2="36"><stop offset="0%" stop-color="#6c63ff"/><stop offset="100%" stop-color="#00d4ff"/></linearGradient>
+                        <radialGradient id="gchat2" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/><stop offset="100%" stop-color="#6c63ff" stop-opacity="0.5"/></radialGradient>
+                      </defs>
+                    </svg>
+                  </div>
+                  <h3>Hello, I'm NexaMind AI</h3>
+                  <p>Your intelligent assistant for business strategy, workflow automation, data insights, and goal coaching. Ask me anything!</p>
+                </div>
+              </div>
+              <div class="chat-input-area">
+                <div class="chat-input-wrapper">
+                  <textarea id="chat-input" placeholder="Ask NexaMind anything — business, AI, automation, strategy..." rows="1" onkeypress="handleChatKey(event)" oninput="autoResizeTextarea(this)"></textarea>
+                  <button class="chat-send-btn" id="chat-send-btn" onclick="sendMessage()">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+                <div class="chat-input-hint">Press Enter to send · Shift+Enter for new line</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== WORKFLOW BUILDER TAB ===== -->
+        <div class="tab-panel" id="tab-workflow">
+          <div class="workflow-container">
+            <div class="workflow-toolbar">
+              <div class="workflow-title-area">
+                <input type="text" id="workflow-name" value="My Automation Workflow" class="workflow-name-input" />
+                <span class="workflow-status" id="workflow-status">Draft</span>
+              </div>
+              <div class="workflow-actions-bar">
+                <button class="wf-btn" onclick="addWorkflowStep('trigger')">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="currentColor"/></svg>
+                  Add Trigger
+                </button>
+                <button class="wf-btn" onclick="addWorkflowStep('action')">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  Add Action
+                </button>
+                <button class="wf-btn" onclick="addWorkflowStep('condition')">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z" stroke="currentColor" stroke-width="2"/></svg>
+                  Add Condition
+                </button>
+                <button class="wf-btn" onclick="addWorkflowStep('notify')">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 01-3.46 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  Add Notify
+                </button>
+                <div class="wf-divider"></div>
+                <button class="wf-btn wf-btn-run" id="run-workflow-btn" onclick="runWorkflow()">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 3l14 9-14 9V3z" fill="currentColor"/></svg>
+                  Run Workflow
+                </button>
+                <button class="wf-btn wf-btn-clear" onclick="clearWorkflow()">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  Clear
+                </button>
+              </div>
+            </div>
+
+            <div class="workflow-canvas" id="workflow-canvas">
+              <div class="workflow-empty" id="workflow-empty">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" opacity="0.3"><circle cx="5" cy="12" r="2" fill="white"/><circle cx="19" cy="6" r="2" fill="white"/><circle cx="19" cy="18" r="2" fill="white"/><path d="M7 12h4M13 8l4-2M13 16l4 2" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <p>Start building your workflow<br/>Click buttons above to add steps</p>
+              </div>
+              <div class="workflow-steps" id="workflow-steps"></div>
+            </div>
+
+            <div class="workflow-log" id="workflow-log">
+              <div class="workflow-log-header">
+                <span>Execution Log</span>
+                <button onclick="clearLog()" class="clear-log-btn">Clear</button>
+              </div>
+              <div class="workflow-log-body" id="workflow-log-body">
+                <span class="log-empty">Workflow log will appear here after running</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== DATA ANALYZER TAB ===== -->
+        <div class="tab-panel" id="tab-analyzer">
+          <div class="analyzer-container">
+            <div class="analyzer-left">
+              <div class="analyzer-input-card">
+                <div class="analyzer-input-header">
+                  <h3>Paste Your Data</h3>
+                  <div class="data-type-selector">
+                    <button class="data-type-btn active" id="dtype-text" onclick="setDataType('text')">Text</button>
+                    <button class="data-type-btn" id="dtype-csv" onclick="setDataType('csv')">CSV</button>
+                    <button class="data-type-btn" id="dtype-json" onclick="setDataType('json')">JSON</button>
+                  </div>
+                </div>
+                <textarea id="data-input" class="data-textarea" placeholder="Paste your data here...
+
+Example CSV:
+Name, Sales, Region
+Alice, 45000, North
+Bob, 38000, South
+Charlie, 52000, East
+Diana, 41000, West"></textarea>
+                <div class="analyzer-input-actions">
+                  <button class="btn-sample" onclick="loadSampleData()">Load Sample Data</button>
+                  <button class="btn-analyze" id="analyze-btn" onclick="analyzeData()">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3 5-5M12 3C7.03 3 3 7.03 3 12s4.03 9 9 9 9-4.03 9-9-4.03-9-9-9z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    Analyze with AI
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="analyzer-right">
+              <div class="analyzer-results" id="analyzer-results">
+                <div class="analyzer-placeholder">
+                  <svg width="56" height="56" viewBox="0 0 24 24" fill="none" opacity="0.25"><path d="M3 17l4-4 3 3 5-6 4 4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="3" width="18" height="18" rx="2" stroke="white" stroke-width="1.5"/></svg>
+                  <p>Paste your data and click<br/><strong>Analyze with AI</strong> to get insights</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== GOAL COACH TAB ===== -->
+        <div class="tab-panel" id="tab-goals">
+          <div class="goals-container">
+            <div class="goals-left">
+              <div class="add-goal-card">
+                <h3>Set a New Goal</h3>
+                <div class="form-group">
+                  <label>Goal Title</label>
+                  <input type="text" id="goal-title" placeholder="e.g., Increase monthly revenue by 30%" />
+                </div>
+                <div class="form-group">
+                  <label>Category</label>
+                  <select id="goal-category">
+                    <option value="business">Business Growth</option>
+                    <option value="productivity">Productivity</option>
+                    <option value="learning">Learning & Skills</option>
+                    <option value="health">Health & Wellness</option>
+                    <option value="finance">Finance</option>
+                    <option value="team">Team & Leadership</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Target Date</label>
+                  <input type="date" id="goal-date" />
+                </div>
+                <div class="form-group">
+                  <label>Priority</label>
+                  <div class="priority-selector">
+                    <button class="priority-btn active" data-priority="high" onclick="setPriority('high')">🔴 High</button>
+                    <button class="priority-btn" data-priority="medium" onclick="setPriority('medium')">🟡 Medium</button>
+                    <button class="priority-btn" data-priority="low" onclick="setPriority('low')">🟢 Low</button>
+                  </div>
+                </div>
+                <button class="btn-add-goal" onclick="addGoal()">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  Add Goal & Get AI Coaching
+                </button>
+              </div>
+            </div>
+
+            <div class="goals-right">
+              <div class="goals-header-row">
+                <h3>Your Goals <span id="goals-count" class="goals-count-badge">0</span></h3>
+                <div class="goals-filter">
+                  <button class="filter-btn active" onclick="filterGoals('all')">All</button>
+                  <button class="filter-btn" onclick="filterGoals('active')">Active</button>
+                  <button class="filter-btn" onclick="filterGoals('completed')">Completed</button>
+                </div>
+              </div>
+              <div class="goals-list" id="goals-list">
+                <div class="goals-empty">
+                  <svg width="56" height="56" viewBox="0 0 24 24" fill="none" opacity="0.25"><circle cx="12" cy="12" r="9" stroke="white" stroke-width="2"/><circle cx="12" cy="12" r="5" stroke="white" stroke-width="2"/><circle cx="12" cy="12" r="2" fill="white"/></svg>
+                  <p>No goals yet. Set your first goal<br/>and let AI coach you to success!</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end tab-panels -->
+    </main>
+  </div><!-- end main-app -->
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- API SETTINGS MODAL -->
+  <div id="settings-modal" class="modal-overlay hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>AI API Settings</h3>
+        <button class="modal-close" onclick="closeSettingsModal()">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">Enter your Gemini API key to enable live AI features. If left blank, the app will use simulated responses.</p>
+        <div class="form-group">
+          <label>Gemini API Key</label>
+          <input type="password" id="api-key-input" placeholder="AIzaSy..." />
+          <div class="api-hint">Get a free key from <a href="https://aistudio.google.com/app/apikey" target="_blank">Google AI Studio</a>.</div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-ghost" onclick="closeSettingsModal()">Cancel</button>
+        <button class="btn-primary" onclick="saveApiKey()">Save Key & Enable Real AI</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/chat.js"></script>
+  <script src="js/workflow.js"></script>
+  <script src="js/analyzer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
